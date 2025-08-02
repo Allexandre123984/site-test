@@ -1,0 +1,51 @@
+{
+  "projectId": "686ff4a2001595970536",
+  "endpoint": "https://fra.cloud.appwrite.io/v1",
+  "functions": [
+    {
+      "$id": "create-checkout-session",
+      "name": "create-checkout-session",
+      "runtime": "node-18.0",
+      "execute": ["any"],
+      "events": [],
+      "schedule": "",
+      "timeout": 15,
+      "enabled": true,
+      "logging": true,
+      "entrypoint": "create-checkout-session.js",
+      "commands": "npm install",
+      "path": "api",
+      "vars": {}
+    },
+    {
+      "$id": "send-paypal-confirmation", 
+      "name": "send-paypal-confirmation",
+      "runtime": "node-18.0",
+      "execute": ["any"],
+      "events": [],
+      "schedule": "",
+      "timeout": 15,
+      "enabled": true,
+      "logging": true,
+      "entrypoint": "send-paypal-confirmation.js",
+      "commands": "npm install",
+      "path": "api",
+      "vars": {}
+    },
+    {
+      "$id": "test-email-config",
+      "name": "test-email-config", 
+      "runtime": "node-18.0",
+      "execute": ["any"],
+      "events": [],
+      "schedule": "",
+      "timeout": 15,
+      "enabled": true,
+      "logging": true,
+      "entrypoint": "test-email-config.js",
+      "commands": "npm install",
+      "path": "api",
+      "vars": {}
+    }
+  ]
+}
